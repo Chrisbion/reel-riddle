@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T08:52:29.800Z",
+        "reason": "Agent: the existing cream paper background supports the cinema ticket-stub design documented in README.md and predates the catalogue and shuffle changes"
+      }
+    ]
+  }
+}

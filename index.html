@@ -6,25 +6,25 @@
 <meta name="page-type" content="software">
 <meta name="site-kind" content="gaming">
 <meta name="theme-color" content="#f3eee3">
-<meta name="description" content="Guess 230 movies from four emoji clues. Choose Hollywood, Kollywood, or Bollywood, reveal the answer, and keep score with friends.">
+<meta name="description" content="Guess movies from four emoji clues. Choose Hollywood, Kollywood, or Bollywood, reveal the answer, and keep score with friends.">
 <title>Reel Riddle — Guess the movie</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Reel Riddle — Four clues, one movie">
-<meta property="og:description" content="Guess 230 Hollywood, Kollywood, and Bollywood movies from four emojis. Play free with friends.">
+<meta property="og:description" content="Guess Hollywood, Kollywood, and Bollywood movies from four emojis. Play free with friends.">
 <style>
 :root{color-scheme:light;--paper:#f3eee3;--card:#fffaf0;--ink:#202720;--muted:#575d52;--line:#d8d1c2;--hot:#ad3825;--green:#dce8c5;--peach:#f6d8c6;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}button:disabled{opacity:.4;cursor:default}button:focus-visible,summary:focus-visible{outline:3px solid var(--hot);outline-offset:3px}[hidden]{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .masthead{border-bottom:1px solid var(--line)}.mast-inner{display:flex;min-height:56px;align-items:center;justify-content:space-between;max-width:1060px;margin:auto;padding:0 16px}.brand{display:flex;align-items:center;gap:8px;font-weight:650;font-size:20px}.brand svg{width:26px;height:26px;color:var(--hot);transform:rotate(-9deg)}.download{min-height:44px;border:0;background:none;padding:0 2px;font-size:12px;font-weight:600;color:var(--muted)}.download span{margin-left:4px}
-.shell{max-width:1060px;margin:auto;padding:16px 16px max(24px,env(safe-area-inset-bottom))}.intro{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:12px}.kicker,.overline,.tiny{font-size:12px;line-height:1.3;font-weight:600}.kicker{margin:0 0 6px;color:var(--hot)}h1{font-family:Georgia,serif;font-size:clamp(34px,8.5vw,52px);font-weight:500;letter-spacing:-.045em;line-height:1.05;margin:0}.ticket{display:none}
-.toolbar{display:grid;gap:8px;margin-bottom:12px}.switcher,.tools{display:grid;gap:8px}.switcher{grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.mode,.tool{min-height:44px;font-size:clamp(11px,3.1vw,14px);font-weight:600;white-space:nowrap}.mode{padding:0 2px;border:0;border-bottom:3px solid transparent;background:none;color:var(--muted)}.mode[aria-pressed=true]{border-color:var(--hot);color:var(--ink)}.mode span{font-size:10px;margin-left:3px;font-variant-numeric:tabular-nums}.tool{border:1px solid var(--line);background:transparent;border-radius:8px;padding:0 6px}.tool.quick{background:var(--card);border-color:var(--line)}.tool.quick[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
-.layout{display:grid;gap:12px;min-width:0}.game,.lineup{background:var(--card);border:1px solid var(--line);border-radius:13px;min-width:0}.game-top{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:12px}.round-index{display:block;margin-top:4px;font-weight:650;font-size:18px;font-variant-numeric:tabular-nums}.overline{color:var(--muted)}.score-block{text-align:right}.score{display:flex;justify-content:end;gap:3px;align-items:baseline;font-size:12px;white-space:nowrap}.score strong{font-weight:650;font-size:20px;font-variant-numeric:tabular-nums}.score span{color:var(--muted)}.progress-track{height:3px;background:var(--line)}.progress-fill{height:100%;background:var(--hot);transform:scaleX(0);transform-origin:left;transition:transform .2s ease-out}
+.shell{max-width:1060px;margin:auto;padding:16px 16px max(24px,env(safe-area-inset-bottom))}.intro{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:12px}h1{font-family:Georgia,serif;font-size:clamp(34px,8.5vw,52px);font-weight:500;letter-spacing:-.045em;line-height:1.05;margin:0}
+.toolbar{display:grid;gap:8px;margin-bottom:12px}.switcher,.tools{display:grid;gap:8px}.switcher{grid-template-columns:repeat(3,minmax(0,1fr))}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.mode,.tool{min-height:44px;font-size:clamp(11px,3.1vw,14px);font-weight:600;white-space:nowrap}.tool{border:1px solid var(--line);background:transparent;border-radius:8px;padding:0 6px}.tool.quick{background:var(--card);border-color:var(--line)}.tool.quick[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.layout{display:grid;gap:12px;min-width:0}.game{background:var(--card);border:1px solid var(--line);border-radius:13px;min-width:0}.game-top{display:grid;gap:8px;align-items:center;padding:12px}.overline{color:var(--muted);font-size:12px;font-weight:600}.scoreboard{display:flex;gap:6px;margin:0}.score{min-width:58px;padding:5px 8px;border-radius:6px;background:var(--green);text-align:center}.score:last-child{background:var(--peach)}.score dt{font-size:11px;font-weight:600}.score dd{margin:0;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
 .stage{padding:12px;text-align:center}.question{margin:0 0 8px;font-size:12px;color:var(--muted)}.clues{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.clue{position:relative;display:grid;place-items:center;min-height:clamp(68px,11svh,96px);border:1px solid #dfcdb2;border-radius:8px;background:#f7e9ca;font-size:clamp(37px,12vw,62px);line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}.clue:nth-child(2){background:#e8ebd6;border-color:#d4dbc0}.clue:nth-child(3){background:#f6dace;border-color:#e5cbbe}.clue:nth-child(4){background:#e6e6ef;border-color:#d5d6e5}.clue:before{content:"0" counter(clue);position:absolute;left:8px;top:7px;font:700 9px/1 system-ui;color:#555346;letter-spacing:.08em}.clues{counter-reset:clue}.clue{counter-increment:clue}
-.answer-area{text-align:center}.answer:not([hidden]){border-top:1px solid var(--line);padding:12px 16px 16px}.year{color:var(--hot);font-size:12px;font-weight:600}.answer h2{font-family:Georgia,serif;font-size:clamp(23px,6.2vw,32px);letter-spacing:-.03em;line-height:1.12;margin:4px 0 6px;overflow-wrap:anywhere}.explanation{font-size:13px;line-height:1.45;color:var(--muted);max-width:48ch;margin:0 auto 8px}.rating{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:355px;margin:auto}.rate,.cancel{min-height:44px;background:transparent;border:1px solid var(--line);border-radius:7px;font-size:13px;font-weight:600}.rate[data-value=correct][aria-pressed=true],.round.correct{background:var(--green);border-color:#a4af87}.rate[data-value=missed][aria-pressed=true],.round.missed{background:var(--peach);border-color:#dbad99}
-.game-bottom{position:relative;display:grid;grid-template-columns:minmax(58px,1fr) minmax(126px,2.2fr) minmax(58px,1fr);gap:8px;align-items:stretch;padding:12px;border-top:1px dashed #c8beaa}.game-bottom:before,.game-bottom:after{content:"";position:absolute;top:-6px;width:10px;height:10px;border:1px solid var(--line);border-radius:50%;background:var(--paper);pointer-events:none}.game-bottom:before{left:-6px}.game-bottom:after{right:-6px}.primary,.nav{min-height:48px;border-radius:7px;font-size:13px;font-weight:650;padding:0 4px}.primary{background:var(--hot);color:#fffaf0;border:1px solid var(--hot)}.nav{background:none;border:1px solid var(--line)}.nav span{font-size:15px}
-.lineup>summary,.how>summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 12px;cursor:pointer;font-size:13px;font-weight:650;list-style:none}.lineup>summary::-webkit-details-marker,.how>summary::-webkit-details-marker{display:none}.lineup>summary:after,.how>summary:after{content:"＋";font-size:15px}.lineup[open]>summary:after,.how[open]>summary:after{content:"−"}.lineup-inner{border-top:1px solid var(--line);padding:12px}.lineup-head{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:8px;color:var(--muted)}.lineup-range{font-size:11px;font-variant-numeric:tabular-nums}.rounds{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.round,.lineup-controls button,.restart{min-height:44px;border-radius:6px;border:1px solid var(--line);background:#f4efe4;font-size:12px;font-weight:600;padding:0}.round.revealed{background:var(--card)}.round[aria-current=true]{outline:2px solid var(--ink);outline-offset:-2px}.round.revealed.correct{background:var(--green)}.round.revealed.missed{background:var(--peach)}.lineup-controls{display:flex;gap:8px;margin-top:7px}.lineup-controls button{flex:1;background:transparent}.restart{width:100%;margin-top:9px;background:transparent}.completion{margin:0 0 10px;background:var(--green);padding:10px;border-radius:6px;font-size:13px}.how{margin-top:2px;color:var(--muted);font-size:13px;line-height:1.55}.how p{margin:0 12px 9px}.footer{border-top:1px solid var(--line);padding-top:10px;margin:4px 0 0;color:var(--muted);font-size:11px}.live-status{margin:0;color:var(--muted);font-size:12px}.live-status:not(:empty){margin-top:7px}
+.answer-area{text-align:center}.answer:not([hidden]){border-top:1px solid var(--line);padding:12px 16px 16px}.year{color:var(--hot);font-size:12px;font-weight:600}.answer h2{font-family:Georgia,serif;font-size:clamp(23px,6.2vw,32px);letter-spacing:-.03em;line-height:1.12;margin:4px 0 6px;overflow-wrap:anywhere}.explanation{font-size:13px;line-height:1.45;color:var(--muted);max-width:48ch;margin:0 auto 8px}.cancel{min-height:44px;background:transparent;border:1px solid var(--line);border-radius:7px;font-size:13px;font-weight:600}
+.game-bottom{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr) minmax(0,1fr);gap:8px;align-items:stretch;padding:12px;border-top:1px dashed #c8beaa}.game-bottom:before,.game-bottom:after{content:"";position:absolute;top:-6px;width:10px;height:10px;border:1px solid var(--line);border-radius:50%;background:var(--paper);pointer-events:none}.game-bottom:before{left:-6px}.game-bottom:after{right:-6px}.primary,.rate{min-height:48px;border-radius:7px;font-size:13px;font-weight:650;padding:0 4px}.primary{background:var(--hot);color:var(--card);border:1px solid var(--hot)}.rate{background:var(--peach);border:1px solid #dbad99}.rate[data-result=correct]{background:var(--green);border-color:#a4af87}
+.how>summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 12px;cursor:pointer;font-size:13px;font-weight:650;list-style:none}.how>summary::-webkit-details-marker{display:none}.how>summary:after{content:"＋";font-size:15px}.how[open]>summary:after{content:"−"}.restart{width:100%;min-height:44px;border-radius:7px;border:1px solid var(--line);background:transparent;font-size:13px;font-weight:600}.how{color:var(--muted);font-size:13px;line-height:1.55}.how p{margin:0 12px 9px}.completion{margin:0;padding:24px 16px;border-top:1px dashed var(--line);font-family:Georgia,serif;font-size:24px;text-align:center}.live-status{margin:0;color:var(--muted);font-size:12px}.live-status:not(:empty){margin-top:7px}
 dialog{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:13px;padding:22px;width:min(400px,calc(100% - 30px))}dialog::backdrop{background:#20272099}dialog h2{font-family:Georgia,serif;margin:0;font-size:25px}dialog p{color:var(--muted);font-size:14px;line-height:1.45}dialog .actions{display:flex;gap:8px}dialog button{flex:1}
 @media(hover:hover){button:not(:disabled):hover{filter:brightness(.94)}}
-@media(min-width:720px){.mast-inner{padding:0 28px}.shell{padding:30px 28px}.intro{align-items:center;margin-bottom:24px}.ticket{display:block;border:1px dashed #9d987d;border-radius:6px;padding:12px 20px;text-align:center;transform:rotate(4deg);background:#f1e3b5;font-weight:650;font-size:14px}.ticket small{display:block;margin-top:4px;font-size:11px}.toolbar{grid-template-columns:minmax(345px,1fr) minmax(250px,auto);gap:14px;margin-bottom:15px}.layout{grid-template-columns:minmax(0,1fr) 230px;align-items:start}.clues{grid-template-columns:repeat(4,minmax(0,1fr))}.clue{min-height:125px}.stage{padding:19px}.game-top{padding:15px 19px}.game-bottom{padding:13px 19px}.rounds{grid-template-columns:repeat(4,minmax(0,1fr))}.how{margin-top:8px}}
+@media(min-width:720px){.mast-inner{padding:0 28px}.shell{padding:30px 28px}.intro{align-items:center;margin-bottom:24px}.toolbar{grid-template-columns:minmax(345px,1fr) minmax(250px,auto);gap:14px;margin-bottom:15px}.layout{grid-template-columns:minmax(0,1fr) 230px;align-items:start}.clues{grid-template-columns:repeat(4,minmax(0,1fr))}.clue{min-height:125px}.stage{padding:19px}.game-top{padding:15px 19px}.game-bottom{padding:13px 19px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 /* The clue board is the screen; the controls are the ticket stub. */
@@ -34,6 +34,14 @@ dialog{border:1px solid var(--line);background:var(--card);color:var(--ink);bord
 h1{font-size:clamp(30px,8vw,50px);line-height:1.1;text-wrap:balance}
 .mast-inner,.shell{padding-inline:16px}
 .game-top{padding:12px 16px}
+.team-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.team-card{display:grid;gap:5px;min-width:0;padding:7px;border:1px solid var(--line);border-radius:7px;background:var(--card);font-size:12px;font-weight:650;text-align:left}
+.team-card[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.team-counts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.team-counts>span{display:grid;justify-items:center;padding:3px 0;border-radius:4px;background:var(--green);font-size:11px}
+.team-counts>span+span{background:var(--peach)}
+.team-counts strong{font-size:16px;line-height:1.2;font-variant-numeric:tabular-nums}
+@media(min-width:720px){.game-top{grid-template-columns:minmax(0,1fr) minmax(240px,2fr)}}
 .stage{padding:8px}
 .clue-screen{--frame:#2e2b25;background:var(--frame);border-radius:8px;padding:8px}
 .question{color:#f7ead5;margin:0 0 8px;font-weight:500}
@@ -41,14 +49,13 @@ h1{font-size:clamp(30px,8vw,50px);line-height:1.1;text-wrap:balance}
 .clue{border:0;border-radius:4px;min-height:clamp(66px,19vw,104px);font-size:clamp(24px,8vw,63px);padding:9px 0 0;white-space:nowrap}
 .clue:nth-child(4){background:#dce6ed}
 .clue:before{font-size:10px;top:6px;left:7px}
-.mode span{font-size:11px}
 
 .game-bottom{padding:8px 12px}
-.primary,.nav,.rate,.tool{transition:background-color .16s,color .16s,border-color .16s,transform .16s}
+.primary,.rate,.tool{transition:background-color .16s,color .16s,border-color .16s,transform .16s}
 button:not(:disabled):active{transform:translateY(1px)}
-@media(hover:hover){.tool:hover,.nav:hover,.rate:hover{background:#eee7d9}.primary:hover{background:#943020}}
+@media(hover:hover){.tool:hover,.restart:hover{background:#eee7d9}.primary:hover{background:#943020;color:var(--card)}}
 @media(min-width:720px){.mast-inner,.shell{padding-inline:28px}.clue{min-height:132px}.stage{padding:12px}.clue-screen{padding:12px}.clues{gap:6px}.question{margin-bottom:12px}.intro{margin-bottom:20px}}
-@media(max-width:359px){.mode span{margin-left:1px}.mast-inner,.shell{padding-inline:12px}.game-bottom{padding-inline:8px;gap:5px}}
+@media(max-width:359px){.mast-inner,.shell{padding-inline:12px}.game-bottom{padding-inline:8px;gap:5px}}
 @media(prefers-reduced-motion:reduce){button:not(:disabled):active{transform:none}}
 
 /* Three compact ticket stubs, with a filled ticket for the current edition. */
@@ -68,14 +75,11 @@ button:not(:disabled):active{transform:translateY(1px)}
 .switcher .mode::before{left:-1px;border-left:0;border-radius:0 5px 5px 0}
 .switcher .mode::after{right:-1px;border-right:0;border-radius:5px 0 0 5px}
 .switcher .mode .edition-name{margin:0;font-size:clamp(12px,3.25vw,14px);font-weight:700}
-.switcher .mode .edition-count{margin:0;font-size:11px;font-weight:500;color:var(--muted)}
 .switcher .mode[aria-pressed=true]{--ticket-stroke:var(--ink);color:var(--card);background:var(--ink)}
-.switcher .mode[aria-pressed=true] .edition-count{color:#dad3c0}
 .switcher .mode:focus-visible{z-index:1;outline-offset:2px}
 @media(hover:hover){.switcher .mode[aria-pressed=false]:hover{background:#eee7d9}}
 @media(min-width:720px){.switcher{gap:8px}}
 #reveal[aria-disabled=true]{background:transparent;border-color:var(--line);color:var(--muted);cursor:default;transform:none}
-.game-bottom[data-revealed=true] .next:not(:disabled){background:var(--ink);color:var(--card);border-color:var(--ink)}
 
 .clue-screen[data-animate=true] .clue-emoji{animation:clue-dissolve 420ms cubic-bezier(.22,.61,.36,1) both}
 .clue:nth-child(2) .clue-emoji{animation-delay:500ms}
@@ -97,580 +101,107 @@ button:not(:disabled):active{transform:translateY(1px)}
 .mast-actions .download{padding:0 4px;white-space:nowrap}
 .share-dialog-link{display:block;width:100%;min-height:44px;margin:8px 0 12px;padding:8px;border:1px solid var(--line);border-radius:7px;background:var(--card);color:var(--ink);font:inherit}
 @media(max-width:359px){.mast-actions{gap:5px}.share-game{padding-inline:7px}.brand{font-size:17px}}
+
+.timer-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 8px;padding:6px 8px 0;border-top:1px solid var(--line);font-size:12px;font-weight:600}
+.timer-display,.timer-controls{display:flex;align-items:center;gap:6px}
+.timer-display svg{width:18px;height:22px;color:var(--hot);flex:none}
+.timer-time{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
+.timer-controls select,.timer-controls button{min-height:44px;padding:0 8px;border:1px solid var(--line);border-radius:7px;background:var(--card);color:var(--ink);font:inherit}
+.timer-controls button{min-width:56px}
+.timer-controls select:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.timer-controls select:disabled{opacity:.65}
+.timer-bar[data-running=true] .sand-stream{animation:sand-fall .55s linear infinite}
+@keyframes sand-fall{to{stroke-dashoffset:-6}}
+#timer-dialog{text-align:center}
+#timer-dialog h2{font-size:clamp(28px,8vw,34px)}
+.timer-clapper{display:block;width:54px;height:54px;margin:0 auto 5px;color:var(--hot)}
+.timer-clapper-arm{transform-origin:6px 20px}
+#timer-dialog[open] .timer-clapper-arm{animation:clapper-close .55s cubic-bezier(.22,.61,.36,1) both}
+@keyframes clapper-close{0%{transform:rotate(-19deg)}65%,100%{transform:rotate(0deg)}80%{transform:rotate(-4deg)}}
+.timer-recap{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line)}
+.timer-recap p{margin:0 0 8px;font-size:13px;font-weight:600}
+.timer-recap .scoreboard{gap:8px}
+.timer-recap .score{flex:1;padding:8px}
+.timer-recap .score dd{font-size:26px;line-height:1.2}
+#timer-dialog .actions{margin-top:16px}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#game">Skip to the game</a>
 <header class="masthead"><div class="mast-inner"><div class="brand"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="22" height="20" rx="3"/><path d="M8 4v20m12-20v20M3 10h5m-5 8h5m12-8h5m-5 8h5"/><path d="m12 10 5 4-5 4z" fill="currentColor" stroke="none"/></svg> Reel Riddle</div><div class="mast-actions"><button class="share-game" id="share-game" type="button">Share game</button><button class="download" id="download" aria-label="Download HTML" title="Download HTML">HTML <span aria-hidden="true">↓</span></button></div></div></header>
 <main class="shell">
-<div class="intro"><div><p class="kicker">230 movies to guess</p><h1>Four clues, one movie</h1></div></div>
+<div class="intro"><h1>Four clues, one movie</h1></div>
 <div class="toolbar">
 <div class="switcher" role="group" aria-label="Choose a movie edition">
-<button type="button" class="mode" data-mode="hollywood" aria-pressed="true"><span class="edition-name">Hollywood</span><span class="edition-count">100 movies</span></button>
-<button type="button" class="mode" data-mode="kollywood" aria-pressed="false"><span class="edition-name">Kollywood</span><span class="edition-count">30 movies</span></button>
-<button type="button" class="mode" data-mode="bollywood" aria-pressed="false"><span class="edition-name">Bollywood</span><span class="edition-count">100 movies</span></button>
+<button type="button" class="mode" data-mode="hollywood" aria-pressed="true"><span class="edition-name">Hollywood</span></button>
+<button type="button" class="mode" data-mode="kollywood" aria-pressed="false"><span class="edition-name">Kollywood</span></button>
+<button type="button" class="mode" data-mode="bollywood" aria-pressed="false"><span class="edition-name">Bollywood</span></button>
 </div>
 <div class="tools" role="group" aria-label="Game options"><button class="tool" id="shuffle">Shuffle</button><button class="tool quick" id="quick">Quick 10</button></div>
 </div>
 <div class="layout">
 <section class="game" id="game" aria-label="Movie guessing game" tabindex="-1">
-<div class="game-top"><div><div class="overline" id="industry">Hollywood edition</div><div class="round-index" id="counter">01 / 100</div></div><div class="score-block"><div class="overline">Correct</div><div class="score"><strong id="score">00</strong><span id="score-total">/ 100 movies</span></div></div></div>
-<div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress"></div></div>
-<div class="stage"><div class="clue-screen" id="clue-screen"><div class="clue-screen-head"><p class="question" id="guess-prompt">Guess out loud</p><label class="clue-motion"><span>Animate clues</span><input id="animate-clues" type="checkbox" role="switch"></label></div><div class="clues" id="clues" role="group" aria-label="Four movie clues"><div class="clue"></div><div class="clue"></div><div class="clue"></div><div class="clue"></div></div></div>
+<div class="game-top">
+  <div class="overline" id="industry">Hollywood edition · Team 1’s turn</div>
+  <div class="team-board" role="group" aria-label="Team scores and turn selection">
+    <button class="team-card" type="button" data-team="0" aria-pressed="true" aria-labelledby="team-one" aria-describedby="team-one-score">
+      <span id="team-one">Team 1</span>
+      <span class="team-counts" id="team-one-score" aria-live="polite" aria-atomic="true"><span>Correct <strong data-score="correct">0</strong></span><span>Wrong <strong data-score="wrong">0</strong></span></span>
+    </button>
+    <button class="team-card" type="button" data-team="1" aria-pressed="false" aria-labelledby="team-two" aria-describedby="team-two-score">
+      <span id="team-two">Team 2</span>
+      <span class="team-counts" id="team-two-score" aria-live="polite" aria-atomic="true"><span>Correct <strong data-score="correct">0</strong></span><span>Wrong <strong data-score="wrong">0</strong></span></span>
+    </button>
+  </div>
 </div>
-<div class="game-bottom"><button class="nav" id="previous" aria-label="Previous movie"><span aria-hidden="true">‹</span> Prev</button><button class="primary" id="reveal" aria-controls="answer" aria-expanded="false">Reveal answer</button><button class="nav next" id="next" aria-label="Next movie">Next <span aria-hidden="true">›</span></button></div>
-<div class="answer-area" aria-live="polite"><div class="answer" id="answer" hidden><div class="year" id="year"></div><h2 id="title"></h2><p class="explanation" id="explanation"></p><div class="rating" role="group" aria-label="Did you guess correctly?"><button class="rate" data-value="correct" aria-pressed="false">Got it</button><button class="rate" data-value="missed" aria-pressed="false">Missed it</button></div></div></div>
+<div class="timer-bar" id="timer-bar">
+  <div class="timer-display">
+    <svg viewBox="0 0 20 24" fill="none" aria-hidden="true">
+      <path d="M4 2h12M4 22h12M5 2v4c0 3 3 5 5 6-2 1-5 3-5 6v4m10-20v4c0 3-3 5-5 6 2 1 5 3 5 6v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M7 7h6l-3 4zm0 13h6l-3-3z" fill="currentColor"/>
+      <path class="sand-stream" d="M10 12v5" stroke="currentColor" stroke-width="1.25" stroke-dasharray="1 2"/>
+    </svg>
+    <span>Timer</span><span class="timer-time" id="timer-time" role="timer" aria-label="Time remaining">1:00</span>
+  </div>
+  <div class="timer-controls">
+    <select id="timer-duration" aria-label="Timer duration"><option value="1">1 min</option><option value="2">2 min</option><option value="5">5 min</option></select>
+    <button id="timer-toggle" type="button" aria-label="Start timer">Start</button>
+  </div>
+</div>
+<div class="stage" id="stage"><div class="clue-screen" id="clue-screen"><div class="clue-screen-head"><p class="question">Guess out loud</p><label class="clue-motion"><span>Animate clues</span><input id="animate-clues" type="checkbox" role="switch"></label></div><div class="clues" id="clues" role="group" aria-label="Four movie clues"><div class="clue"></div><div class="clue"></div><div class="clue"></div><div class="clue"></div></div></div>
+</div>
+<div class="game-bottom" id="round-actions"><button class="rate" data-result="wrong">Wrong</button><button class="primary" id="reveal" aria-controls="answer" aria-expanded="false">Reveal answer</button><button class="rate" data-result="correct">Correct</button></div>
+<div class="answer-area" aria-live="polite"><div class="answer" id="answer" hidden><div class="year" id="year"></div><h2 id="title"></h2><p class="explanation" id="explanation"></p></div></div>
+<h2 class="completion" id="completion" tabindex="-1" hidden>Game complete</h2>
 </section>
-<aside class="sidebar"><details class="lineup" id="lineup"><summary>Movie lineup</summary><div class="lineup-inner">
-<div class="completion" id="completion" hidden></div><div class="lineup-head"><span id="progress-copy">0 of 100 answers revealed</span><span class="lineup-range" id="range"></span></div>
-<div class="rounds" id="rounds" role="group" aria-label="Jump to a movie"></div><div id="lineup-controls" class="lineup-controls" hidden><button id="page-back" aria-label="Previous lineup page">‹ Page</button><button id="page-next" aria-label="Next lineup page">Page ›</button></div>
-<button class="restart" id="restart">Start over</button></div></details>
-<details class="how"><summary>How to play</summary><p>Choose an edition and say your guess. Reveal the movie and mark whether you got it. Use the lineup to jump to any round.</p><p>Quick 10 deals ten random movies. Shuffle mixes the unrevealed movies ahead of you and keeps your score.</p></details></aside>
+<aside class="sidebar"><details class="how"><summary>How to play</summary><p>Say your guess out loud. Reveal the answer whenever you need it. Choose Wrong or Correct to score for the active team.</p><p>Tap the other team’s score to pass the turn and deal a fresh movie. You can also pass when time runs out.</p><p>Quick 10 uses up to ten movies from the shared lineup. Shuffle mixes the upcoming movies and keeps both scores.</p></details><button class="restart" id="restart">New match</button></aside>
 </div><div class="live-status" id="status" role="status"></div>
 
 </main>
-<dialog id="restart-dialog"><h2>A fresh start?</h2><p id="restart-copy">Reset this game and deal a new lineup.</p><div class="actions"><button class="cancel" id="cancel">Keep playing</button><button class="primary" id="confirm">Restart</button></div></dialog>
+<dialog id="restart-dialog" aria-labelledby="restart-heading"><h2 id="restart-heading">Start a new match?</h2><p>Both teams’ scores will reset and all movies will be shuffled back in.</p><div class="actions"><button class="cancel" id="cancel">Keep playing</button><button class="primary" id="confirm">Start new match</button></div></dialog>
 <dialog id="share-dialog"><h2>Share Reel Riddle</h2><label for="share-link">Game link</label><input id="share-link" class="share-dialog-link" type="url" readonly><div class="actions"><button id="share-close" type="button" class="cancel">Close</button><button id="copy-link" type="button" class="primary">Copy link</button></div><p id="share-status" role="status"></p></dialog>
+<dialog id="timer-dialog" aria-labelledby="timer-heading" aria-describedby="timer-recap">
+  <svg class="timer-clapper" viewBox="0 0 48 48" aria-hidden="true">
+    <rect x="6" y="19" width="36" height="23" rx="4" fill="var(--ink)"/>
+    <path d="M12 30h24m-24 6h14" stroke="var(--card)" stroke-width="1.5" stroke-linecap="round"/>
+    <g class="timer-clapper-arm">
+      <rect x="6" y="13" width="36" height="8" rx="2" fill="currentColor"/>
+      <path d="m13 14 3 6m6-6 3 6m6-6 3 6" stroke="var(--card)" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <h2 id="timer-heading">Time’s up!</h2>
+  <div class="timer-recap" id="timer-recap">
+    <p id="timer-score-label">Team 1’s score</p>
+    <dl class="scoreboard">
+      <div class="score"><dt>Correct</dt><dd id="timer-correct">0</dd></div>
+      <div class="score"><dt>Wrong</dt><dd id="timer-wrong">0</dd></div>
+    </dl>
+  </div>
+  <div class="actions"><button class="cancel" id="timer-continue" type="button" autofocus>Continue</button><button class="primary" id="timer-pass" type="button">Pass to Team 2</button></div>
+</dialog>
+<script id="movie-catalogue" src="./movies.js"></script>
 <script>
 'use strict';
-const movies={
-hollywood:[
-['Titanic',1997,['🚢','🧊','💑','🌊'],'An ocean liner, an iceberg, and a romance at sea.'],
-['The Lion King',1994,['🦁','👑','🐗','🌅'],'A lion prince, his unlikely friends, and a kingdom to reclaim.'],
-['Jurassic Park',1993,['🦖','🧬','🏝️','🚙'],'Cloned dinosaurs turn an island safari into a survival story.'],
-['Harry Potter and the Philosopher’s Stone',2001,['⚡','🦉','🪄','🏰'],'A boy with a lightning scar discovers Hogwarts. Also released as Sorcerer’s Stone.'],
-['Finding Nemo',2003,['🐠','🔍','🦈','🌊'],'A father crosses the ocean to find his missing clownfish son.'],
-['Spider-Man',2002,['🕷️','🧑','🕸️','🏙️'],'A spider bite turns a young New Yorker into a web-slinging hero.'],
-['The Dark Knight',2008,['🦇','🤡','🏙️','🃏'],'Gotham’s masked protector faces the Joker.'],
-['Inception',2010,['😴','🌀','🏙️','🪀'],'Layered dreams, folding cities, and a spinning totem.'],
-['Interstellar',2014,['🚀','🌽','🕳️','⌚'],'A space mission beyond a wormhole, a dying Earth, and time itself.'],
-['The Matrix',1999,['💊','🕶️','💻','🥋'],'A choice of pills reveals a simulated world and impossible combat.'],
-['Avatar',2009,['🔵','👽','🌳','🐉'],'Blue inhabitants, a sacred forest, and flying creatures on Pandora.'],
-['Jaws',1975,['🦈','🏖️','🚤','😱'],'A beach town is terrorized by a great white shark.'],
-['Home Alone',1990,['🏠','👦','🎄','🪤'],'A boy left home at Christmas sets traps for two burglars.'],
-['Frozen',2013,['👭','❄️','⛄','🏰'],'Two royal sisters, magical ice, and a very friendly snowman.'],
-['Toy Story',1995,['🤠','🚀','🧸','👦'],'A cowboy toy and a space ranger learn to share their owner’s world.'],
-['Ratatouille',2007,['🐀','👨‍🍳','🍲','🇫🇷'],'A rat with a gift for cooking finds his way into a Paris kitchen.'],
-['Up',2009,['🏠','🎈','👴','👦'],'An elderly man and a young scout fly off in a balloon-lifted house.'],
-['WALL-E',2008,['🤖','🗑️','🌱','🚀'],'A lonely waste-collecting robot finds a plant and follows love into space.'],
-['Kung Fu Panda',2008,['🐼','🥋','🥟','🐉'],'A dumpling-loving panda becomes the Dragon Warrior.'],
-['The Lord of the Rings: The Fellowship of the Ring',2001,['💍','🧙','🧝','🌋'],'A fellowship sets out to destroy a powerful ring in Mordor.'],
-['Pirates of the Caribbean: The Curse of the Black Pearl',2003,['🏴‍☠️','🚢','💰','💀'],'Pirates, a stolen ship, and a treasure that carries an undead curse.'],
-['Back to the Future',1985,['🚗','⚡','🕰️','👨‍🔬'],'A scientist’s car sends a teenager back through time.'],
-['E.T. the Extra-Terrestrial',1982,['👽','🚲','🌕','☎️'],'A stranded alien, a flying bicycle, and a call home.'],
-['The Terminator',1984,['🤖','🔫','🕰️','👩'],'A relentless machine travels through time to hunt Sarah Connor.'],
-['The Avengers',2012,['🔨','🛡️','💚','🏙️'],'Earth’s heroes assemble to defend New York from an alien invasion.'],
-['King Kong',2005,['🦍','🏝️','👩','🏙️'],'A giant ape is taken from an island to New York.'],
-['Forrest Gump',1994,['🏃','🍫','🪶','🚌'],'A remarkable runner tells his life story on a bench, chocolates in hand.'],
-['Cast Away',2000,['✈️','🏝️','🏐','🔥'],'A plane crash leaves a man on an island with a volleyball companion.'],
-['The Devil Wears Prada',2006,['😈','👠','👗','📰'],'A young assistant navigates the demanding world of a fashion magazine.'],
-['Coco',2017,['🎸','💀','🌼','👨‍👩‍👦'],'A young musician journeys into the Land of the Dead to uncover his family’s story.'],
-["The Incredibles", 2004, ["🦸", "👨‍👩‍👧‍👦", "🏝️", "🤖"], "A family of undercover superheroes takes on a villain and his battle robot."],
-["Monsters, Inc.", 2001, ["👹", "🚪", "👧", "⚡"], "Monsters harvest screams through closet doors until a little girl changes everything."],
-["Shrek", 2001, ["🟢", "🫏", "🏰", "👸"], "An ogre and a donkey set out to rescue a princess."],
-["Madagascar", 2005, ["🦁", "🦓", "🐧", "🏝️"], "Four zoo animals end up on an island full of lemurs."],
-["How to Train Your Dragon", 2010, ["🐉", "🛡️", "🤝", "🪽"], "A young Viking befriends a dragon his village fears."],
-["Ice Age", 2002, ["🦣", "🧊", "👶", "🌰"], "A mammoth and his unlikely friends try to return a human baby."],
-["Cars", 2006, ["🏎️", "⚡", "🏁", "🏜️"], "A racing star gets stranded in a tiny desert town."],
-["Inside Out", 2015, ["🙂", "😢", "😡", "🧠"], "Personified emotions help a girl cope with a big move."],
-["Moana", 2016, ["🌊", "🛶", "🪝", "🌋"], "A young voyager and a demigod set out to restore a stolen heart."],
-["Aladdin", 1992, ["🪔", "🧞", "🐒", "🏰"], "A street thief finds a magic lamp and uses its wishes to woo a princess."],
-["Beauty and the Beast", 1991, ["🌹", "📚", "🏰", "🐗"], "A book-loving young woman meets a cursed prince in an enchanted castle."],
-["The Little Mermaid", 1989, ["🧜‍♀️", "🦀", "🐙", "🎤"], "A mermaid bargains with a sea witch for a life on land."],
-["Mulan", 1998, ["🐉", "⚔️", "🏯", "🪭"], "A young woman takes her father’s place in the army."],
-["Tangled", 2010, ["👩‍🦳", "🏰", "🍳", "🏮"], "A princess with magical hair escapes her tower with a thief and a frying pan."],
-["Zootopia", 2016, ["🐰", "🦊", "👮", "🦥"], "A rabbit cop and a fox investigate a mystery in an animal metropolis."],
-["The LEGO Movie", 2014, ["🧱", "👷", "🦇", "🌮"], "An ordinary builder is mistaken for the hero who can save a world made of bricks."],
-["Despicable Me", 2010, ["🌕", "🟡", "👧", "🦹"], "A supervillain plots to steal the moon while caring for three girls."],
-["Megamind", 2010, ["🔵", "🧠", "🦸", "🏙️"], "A blue supervillain finds victory less satisfying than expected."],
-["Wreck-It Ralph", 2012, ["🕹️", "👊", "🍬", "🏎️"], "An arcade game villain enters a candy racing world to prove himself."],
-["Soul", 2020, ["🎹", "🎷", "👻", "✨"], "A jazz pianist has an unexpected detour through the afterlife."],
-["Apollo 13", 1995, ["🚀", "🌕", "💥", "📡"], "A lunar mission becomes a race to bring its astronauts home."],
-["Gravity", 2013, ["👩‍🚀", "🛰️", "💥", "🌍"], "An astronaut fights to get home after debris destroys her shuttle."],
-["The Martian", 2015, ["🔴", "🥔", "👨‍🚀", "📡"], "An astronaut stranded on Mars grows potatoes and tries to contact Earth."],
-["Eternal Sunshine of the Spotless Mind", 2004, ["💔", "🧠", "🧽", "❄️"], "Two former lovers have memories of their relationship erased."],
-["The Truman Show", 1998, ["📺", "🎥", "🏘️", "⛵"], "A man realizes his entire life is a televised production."],
-["Groundhog Day", 1993, ["🦫", "🔁", "📅", "📺"], "A TV weatherman keeps waking up on the same day in Pennsylvania."],
-["Ghostbusters", 1984, ["👻", "🚫", "🚗", "🍬"], "A team hunts ghosts in New York and faces a giant marshmallow mascot."],
-["Men in Black", 1997, ["👽", "🕶️", "🕴️", "💡"], "Secret agents monitor aliens and erase witnesses’ memories."],
-["Independence Day", 1996, ["🇺🇸", "🛸", "🏛️", "💥"], "An alien invasion threatens Earth over the Fourth of July."],
-["Edward Scissorhands", 1990, ["✂️", "👐", "🌳", "❄️"], "A man with scissors for hands finds himself in a pastel suburb."],
-["The Mask", 1994, ["🎭", "🟢", "🕺", "🐕"], "A mild-mannered bank clerk transforms when he puts on a green mask."],
-["Mrs. Doubtfire", 1993, ["👨", "🎭", "👵", "🫖"], "A divorced father disguises himself as a nanny to spend time with his children."],
-["The Parent Trap", 1998, ["👭", "🏕️", "🔄", "💍"], "Twin girls meet at camp, swap places, and try to reunite their parents."],
-["Legally Blonde", 2001, ["👱‍♀️", "💅", "⚖️", "🐕"], "A stylish sorority alum takes Harvard Law by surprise."],
-["Mean Girls", 2004, ["🏫", "👚", "📕", "👑"], "A new student joins a clique whose secrets are written in the Burn Book."],
-["Clueless", 1995, ["👗", "🛍️", "💘", "🚗"], "A Beverly Hills teen plays matchmaker while trying to figure out her own love life."],
-["Pretty Woman", 1990, ["👠", "🛍️", "💎", "🏨"], "A wealthy businessman and a woman he hires fall for each other in Los Angeles."],
-["The Princess Diaries", 2001, ["👓", "👸", "💄", "🏫"], "A shy teenager learns she is heir to a European throne."],
-["La La Land", 2016, ["🎹", "💃", "🌃", "🎬"], "A jazz musician and an aspiring actress fall in love in Los Angeles."],
-["The Greatest Showman", 2017, ["🎪", "🎩", "🎤", "🤸"], "P. T. Barnum builds a spectacle around a group of outsiders."],
-["The Sound of Music", 1965, ["🎶", "🏔️", "👩‍🏫", "👧"], "A governess brings music into the lives of the von Trapp children."],
-["Grease", 1978, ["🏫", "🕺", "🛠️", "🚗"], "A summer romance continues amid school cliques and a drag race."],
-["Mamma Mia!", 2008, ["🇬🇷", "💍", "👩", "👨‍👨‍👦"], "A bride invites three possible fathers to her island wedding."],
-["Cinderella", 1950, ["👠", "🎃", "🕛", "🏰"], "A glass slipper and a midnight deadline change a young woman’s fate."],
-["The Wizard of Oz", 1939, ["🌪️", "👠", "🦁", "🧙‍♀️"], "A tornado sends Dorothy to the land of Oz."],
-["Alice in Wonderland", 1951, ["🐇", "⏱️", "🍵", "♥️"], "A girl follows a white rabbit into a world with a tea party and a queen of hearts."],
-["Willy Wonka & the Chocolate Factory", 1971, ["🍫", "🎫", "🏭", "🎩"], "A golden ticket earns Charlie a tour of an eccentric chocolatier’s factory."],
-["Mary Poppins", 1964, ["☂️", "👩‍👧‍👦", "🎶", "🪁"], "A magical nanny arrives by umbrella and brings a family together."],
-["Night at the Museum", 2006, ["🏛️", "🌙", "🦴", "👮"], "A night guard discovers the exhibits are alive after dark."],
-["National Treasure", 2004, ["📜", "🔍", "🇺🇸", "💰"], "A treasure hunter follows clues tied to the Declaration of Independence."],
-["Indiana Jones and the Raiders of the Lost Ark", 1981, ["🤠", "🐍", "🏺", "🗺️"], "An archaeologist races to find the Ark of the Covenant."],
-["Mission: Impossible", 1996, ["🕵️", "🪢", "💻", "😷"], "A disavowed agent attempts a famous suspended break-in to clear his name."],
-["Top Gun", 1986, ["🛩️", "🕶️", "🏐", "🏅"], "Navy pilots compete at an elite school and play volleyball in their downtime."],
-["The Fast and the Furious", 2001, ["🏎️", "🌃", "👮", "💨"], "An undercover cop enters Los Angeles’s street racing scene."],
-["Ocean’s Eleven", 2001, ["🎰", "💵", "🤵", "🔐"], "A crew attempts to rob three Las Vegas casinos in one night."],
-["Speed", 1994, ["🚌", "💣", "⏱️", "🚓"], "A city bus will explode if it drops below a set speed."],
-["Die Hard", 1988, ["🏢", "🎄", "👮", "👣"], "A barefoot cop takes on a group of criminals in a tower on Christmas Eve."],
-["Rocky", 1976, ["🥊", "🪜", "🥩", "🏙️"], "A Philadelphia boxer trains for an unlikely title shot."],
-["Karate Kid", 1984, ["🥋", "🧽", "🚗", "🦩"], "A teenager learns karate through chores and an iconic one-legged kick."],
-["The Shawshank Redemption", 1994, ["⛓️", "⛏️", "🖼️", "🌧️"], "A prisoner hides his plans behind posters and dreams of freedom."],
-["The Green Mile", 1999, ["⛓️", "🟩", "🐁", "✨"], "A death row guard encounters a prisoner with an extraordinary gift and a memorable mouse."],
-["The Sixth Sense", 1999, ["👦", "👻", "🤫", "🧑‍⚕️"], "A child psychologist tries to help a boy who sees the dead."],
-["A Quiet Place", 2018, ["🤫", "👂", "👹", "👨‍👩‍👧‍👦"], "A family stays silent to evade creatures that hunt by sound."],
-["The Hunger Games", 2012, ["🏹", "🔥", "🐦", "🏟️"], "A young archer volunteers for a deadly televised competition."],
-["Twilight", 2008, ["🧛", "🍎", "🌲", "💘"], "A teenager falls for a vampire in the Pacific Northwest."],
-["Black Panther", 2018, ["🐈‍⬛", "👑", "🌍", "💎"], "A king returns to Wakanda and faces a challenge to his throne."],
-["Iron Man", 2008, ["🦾", "🔴", "⚙️", "💡"], "An engineer builds a powered suit after being taken captive."],
-["Guardians of the Galaxy", 2014, ["🦝", "🌳", "📼", "🌌"], "A misfit crew includes a talking raccoon, a tree, and a man with an old mixtape."],
-["Wicked", 2024, ["🧙‍♀️", "🟢", "🩷", "🧹"], "Two young witches form an unlikely friendship before their paths diverge."],
-["Barbie", 2023, ["🎀", "🏡", "🛼", "🌎"], "A famous doll leaves her pink world to look for answers in the real one."]
-],
-kollywood:[
-['Enthiran',2010,['🤖','👨‍🔬','❤️','⚡'],'A scientist builds Chitti, a robot whose human emotions cause chaos.'],
-['2.0',2018,['🤖','📱','🐦','🦅'],'Chitti returns to face a bird-loving force that attacks through mobile phones.'],
-['Anniyan',2005,['⚖️','📖','😡','🎭'],'A rule-bound lawyer, ancient punishments, and multiple identities.'],
-['Ghajini',2005,['🧠','📸','✍️','💪'],'A man uses photos and tattoos to pursue revenge despite memory loss.'],
-['Sivaji',2007,['💻','💰','🏥','🪙'],'A software professional fights corruption to fund education and healthcare.'],
-['Baashha',1995,['🛺','😎','👊','🏙️'],'A quiet auto driver in Chennai hides a powerful past in Mumbai.'],
-['Padayappa',1999,['🐍','💪','👩','🪑'],'A fearless hero, a formidable rival, and an iconic chair moment.'],
-['Muthu',1995,['🐎','🛒','🎭','👑'],'A loyal carriage driver, a stage actress, and a hidden family inheritance.'],
-['Chandramukhi',2005,['🏰','👻','💃','🧠'],'A mysterious dancer’s presence haunts a mansion as a psychiatrist investigates.'],
-['Thuppakki',2012,['🪖','🔫','💣','🏙️'],'An army officer on leave hunts a sleeper cell in Mumbai.'],
-['Kaththi',2014,['👥','🌾','💧','🏭'],'A lookalike switch puts a fugitive in the middle of a farmers’ water struggle.'],
-['Master',2021,['👨‍🏫','🏫','🥃','👊'],'A troubled professor confronts a gangster exploiting children in a juvenile home.'],
-['Leo',2023,['☕','🍫','🦁','🔫'],'A café owner’s peaceful life collides with a violent past and a disputed identity.'],
-['Bigil',2019,['⚽','👩','🏆','📣'],'A former footballer coaches a women’s team toward a championship.'],
-['Theri',2016,['👮','👧','🍞','🔥'],'A former police officer runs a bakery while protecting his daughter.'],
-['Mersal',2017,['👨‍⚕️','🎩','👬','🏥'],'Medicine, magic, and brothers confronting corruption in healthcare.'],
-['Vikram',2022,['🕵️','🎭','👶','🔫'],'An undercover veteran, masked operatives, and a grandchild to protect.'],
-['Kaithi',2019,['⛓️','🚛','👧','🌙'],'An ex-prisoner drives through a dangerous night while hoping to meet his daughter.'],
-['Vikram Vedha',2017,['👮','🦹','📖','⚖️'],'A cop and a gangster trade stories that challenge right and wrong.'],
-['Nayakan',1987,['👦','🚆','🏙️','👑'],'A boy’s escape to Bombay becomes the rise of a powerful underworld figure.'],
-['Indian',1996,['🇮🇳','👴','🥋','💸'],'An elderly freedom fighter uses his martial skills against corruption.'],
-['Dasavathaaram',2008,['🔟','🎭','🧪','🌊'],'Ten roles, a dangerous biological vial, and a tsunami.'],
-['24',2016,['⌚','🕰️','👨‍🔬','👥'],'A scientist’s time-travel watch draws his son and twin brother into conflict.'],
-['Soorarai Pottru',2020,['✈️','🪙','👨‍✈️','🌾'],'A man from a village dreams of making air travel affordable to everyone.'],
-['Jai Bhim',2021,['⚖️','👨‍⚖️','🔍','⛓️'],'A lawyer fights for justice after a tribal man disappears in police custody.'],
-['Ratsasan',2018,['👮','🎬','🎒','🔪'],'An aspiring filmmaker becomes a cop investigating a series of schoolgirl murders. Also spelled Raatchasan.'],
-['96',2018,['📸','🏫','💑','🎶'],'A photographer reunites with his school sweetheart at a class reunion.'],
-['Oh My Kadavule',2020,['💍','💔','🙏','🔁'],'A struggling marriage gets a divine chance to take a different path.'],
-['Doctor',2021,['👨‍⚕️','🪖','👧','🚂'],'An army doctor and a family investigate a girl’s abduction and a trafficking network.'],
-['Maanaadu',2021,['🔁','⏰','🎤','🔫'],'A man relives a day involving a political conference and an assassination plot.']
-],
-bollywood:[
-  [
-    "Sholay",
-    1975,
-    [
-      "👬",
-      "🔫",
-      "🏜️",
-      "🚂"
-    ],
-    "Two outlaws are hired to defend a village from the bandit Gabbar Singh."
-  ],
-  [
-    "Dilwale Dulhania Le Jayenge",
-    1995,
-    [
-      "🚆",
-      "💑",
-      "🌼",
-      "🇮🇳"
-    ],
-    "A romance that begins on a European trip leads to a wedding showdown in Punjab."
-  ],
-  [
-    "3 Idiots",
-    2009,
-    [
-      "👨‍🎓",
-      "👨‍🎓",
-      "👨‍🎓",
-      "⚙️"
-    ],
-    "Three engineering students challenge pressure, expectations, and the meaning of success."
-  ],
-  [
-    "Lagaan",
-    2001,
-    [
-      "🏏",
-      "🌾",
-      "☀️",
-      "🇬🇧"
-    ],
-    "Villagers challenge British officers to a cricket match to escape a crushing tax."
-  ],
-  [
-    "Dangal",
-    2016,
-    [
-      "🤼",
-      "👭",
-      "👨",
-      "🥇"
-    ],
-    "A father trains his daughters to become champion wrestlers."
-  ],
-  [
-    "PK",
-    2014,
-    [
-      "👽",
-      "📻",
-      "🙏",
-      "🌍"
-    ],
-    "An alien stranded on Earth questions human beliefs while searching for his stolen remote."
-  ],
-  [
-    "Taare Zameen Par",
-    2007,
-    [
-      "👦",
-      "🎨",
-      "🔤",
-      "👨‍🏫"
-    ],
-    "An art teacher helps a boy with dyslexia discover his strengths."
-  ],
-  [
-    "Bajrangi Bhaijaan",
-    2015,
-    [
-      "👧",
-      "🤐",
-      "🚶",
-      "🇵🇰"
-    ],
-    "A devoted man helps a mute Pakistani girl find her way home."
-  ],
-  [
-    "Munna Bhai M.B.B.S.",
-    2003,
-    [
-      "🦹",
-      "🩺",
-      "🏥",
-      "🤗"
-    ],
-    "A gangster enters medical college and brings his famous healing hugs."
-  ],
-  [
-    "Lage Raho Munna Bhai",
-    2006,
-    [
-      "🦹",
-      "👓",
-      "🕊️",
-      "📻"
-    ],
-    "A lovable gangster turns to Gandhi’s ideas while falling for a radio host."
-  ],
-  [
-    "Chak De! India",
-    2007,
-    [
-      "🏑",
-      "👩",
-      "🇮🇳",
-      "🏆"
-    ],
-    "A former player coaches India’s women’s hockey team toward a world title."
-  ],
-  [
-    "Swades",
-    2004,
-    [
-      "🚀",
-      "🏡",
-      "💡",
-      "🇮🇳"
-    ],
-    "A NASA scientist returns to an Indian village and helps bring electricity to its people."
-  ],
-  [
-    "Zindagi Na Milegi Dobara",
-    2011,
-    [
-      "🇪🇸",
-      "🤿",
-      "🪂",
-      "🐂"
-    ],
-    "Three friends face their fears on a Spanish road trip full of adventure."
-  ],
-  [
-    "Dil Chahta Hai",
-    2001,
-    [
-      "👬",
-      "🏖️",
-      "🚗",
-      "❤️"
-    ],
-    "Three close friends navigate love and growing up, with a memorable trip to Goa."
-  ],
-  [
-    "Rock On!!",
-    2008,
-    [
-      "🎸",
-      "🥁",
-      "🎤",
-      "🤝"
-    ],
-    "Old friends reunite to revive their rock band and unfinished musical dreams."
-  ],
-  [
-    "Rockstar",
-    2011,
-    [
-      "🎸",
-      "🎤",
-      "💔",
-      "🔥"
-    ],
-    "A musician’s rise to fame is fuelled by a passionate and painful love story."
-  ],
-  [
-    "Barfi!",
-    2012,
-    [
-      "🤐",
-      "👂",
-      "💑",
-      "🚂"
-    ],
-    "A deaf, non-speaking young man finds love and friendship in a story set around Darjeeling."
-  ],
-  [
-    "Queen",
-    2013,
-    [
-      "👰",
-      "💔",
-      "🧳",
-      "🗼"
-    ],
-    "After her wedding is called off, a young woman takes her European honeymoon alone."
-  ],
-  [
-    "Kahaani",
-    2012,
-    [
-      "🤰",
-      "🔍",
-      "🏙️",
-      "🎎"
-    ],
-    "A seemingly pregnant woman searches Kolkata for her missing husband during Durga Puja."
-  ],
-  [
-    "Andhadhun",
-    2018,
-    [
-      "🎹",
-      "🕶️",
-      "👁️",
-      "🔪"
-    ],
-    "A pianist pretending to be blind gets caught up in a murder."
-  ],
-  [
-    "Drishyam",
-    2015,
-    [
-      "👨‍👩‍👧‍👧",
-      "🎬",
-      "👮",
-      "🗓️"
-    ],
-    "A movie-loving father uses a carefully constructed timeline to protect his family."
-  ],
-  [
-    "Gully Boy",
-    2019,
-    [
-      "🎤",
-      "🎧",
-      "🏘️",
-      "✍️"
-    ],
-    "A young man from Mumbai’s streets finds his voice through rap."
-  ],
-  [
-    "Om Shanti Om",
-    2007,
-    [
-      "🎬",
-      "🔥",
-      "🔁",
-      "💑"
-    ],
-    "A film extra’s tragic romance returns in a tale of reincarnation and revenge."
-  ],
-  [
-    "Koi... Mil Gaya",
-    2003,
-    [
-      "👽",
-      "💻",
-      "☀️",
-      "🤝"
-    ],
-    "A computer signal brings a friendly alien whose powers are linked to sunlight."
-  ],
-  [
-    "Krrish",
-    2006,
-    [
-      "🦸",
-      "🎭",
-      "🏙️",
-      "🧪"
-    ],
-    "A young man with extraordinary powers becomes a masked hero and uncovers a scientific conspiracy."
-  ],
-  [
-    "Dhoom",
-    2004,
-    [
-      "🏍️",
-      "💰",
-      "👮",
-      "💨"
-    ],
-    "A cop chases a gang of high-speed motorcycle thieves."
-  ],
-  [
-    "Don",
-    2006,
-    [
-      "🕶️",
-      "🦹",
-      "👥",
-      "👮"
-    ],
-    "A lookalike is drawn into a police operation involving a powerful criminal."
-  ],
-  [
-    "Kal Ho Naa Ho",
-    2003,
-    [
-      "🗽",
-      "💑",
-      "❤️",
-      "🏥"
-    ],
-    "A spirited newcomer changes two friends’ lives while concealing a serious heart condition."
-  ],
-  [
-    "Kuch Kuch Hota Hai",
-    1998,
-    [
-      "🏀",
-      "👫",
-      "✉️",
-      "🏕️"
-    ],
-    "College friends, a daughter’s letters, and a reunion at summer camp."
-  ],
-  [
-    "Jab We Met",
-    2007,
-    [
-      "🚆",
-      "🗣️",
-      "💑",
-      "🏔️"
-    ],
-    "A chance train encounter with a talkative woman transforms a troubled businessman’s life."
-  ],
-["Mughal-e-Azam", 1960, ["👑", "🏰", "💃", "⛓️"], "A Mughal prince falls in love with a court dancer despite the emperor’s opposition."],
-["Mother India", 1957, ["👩", "🌾", "🐂", "👩‍👦‍👦"], "A mother fights poverty to raise her sons and protect her village."],
-["Deewaar", 1975, ["🧱", "👬", "👮", "🛐"], "Two brothers grow up on opposite sides of the law."],
-["Amar Akbar Anthony", 1977, ["👬", "🛕", "🕌", "⛪"], "Three brothers separated in childhood are raised in three different faiths."],
-["Anand", 1971, ["🏥", "🩺", "🙂", "🎙️"], "A terminally ill man befriends a doctor and insists on living joyfully."],
-["Chupke Chupke", 1975, ["🚗", "👨‍🏫", "🤫", "🎭"], "A professor poses as a chauffeur to pull a prank on his in-laws."],
-["Gol Maal", 1979, ["🥸", "👨‍💼", "🏑", "👬"], "An employee invents a twin after his strict boss catches him at a hockey match."],
-["Mr. India", 1987, ["🫥", "⌚", "👧", "🦹"], "An inventor’s device turns its wearer invisible, and a villain threatens a household of children."],
-["Qayamat Se Qayamat Tak", 1988, ["💑", "⚔️", "🏕️", "💔"], "Young lovers elope after their feuding families stand in their way."],
-["Maine Pyar Kiya", 1989, ["💌", "🕊️", "💪", "💑"], "A young man must prove himself to the father of the woman he loves."],
-["Hum Aapke Hain Koun..!", 1994, ["💍", "🏏", "🐕", "💌"], "A wedding brings two families together, and Tuffy the dog helps save a love story."],
-["Andaz Apna Apna", 1994, ["🤪", "👬", "💰", "🦹"], "Two schemers try to marry a rich heiress and run into Crime Master Gogo."],
-["Hum Dil De Chuke Sanam", 1999, ["🎶", "💑", "💍", "🇮🇹"], "A husband helps his wife search for her first love in Europe."],
-["Devdas", 2002, ["🥃", "💔", "💃", "🏰"], "A man spirals after being separated from Paro and finds refuge with Chandramukhi."],
-["Kabhi Khushi Kabhie Gham", 2001, ["👨‍👩‍👦‍👦", "💍", "🇬🇧", "🏡"], "A younger brother travels to London to reunite his estranged family."],
-["Kaho Naa... Pyaar Hai", 2000, ["🎤", "🛥️", "💔", "👥"], "After a singer dies, his girlfriend meets a lookalike in New Zealand."],
-["Mohabbatein", 2000, ["🎻", "❤️", "🏫", "👨‍🏫"], "A music teacher challenges a strict headmaster’s rules about love."],
-["Veer-Zaara", 2004, ["🇮🇳", "🇵🇰", "⛓️", "⚖️"], "A lawyer uncovers the story of a cross-border romance and decades in prison."],
-["Main Hoon Na", 2004, ["🪖", "🎓", "👨‍🏫", "🕵️"], "An army major goes undercover as a student to protect a general’s daughter."],
-["Chennai Express", 2013, ["🚆", "🥥", "💑", "🏡"], "A man boards a train to South India and gets swept up in a woman’s escape from her family."],
-["Rab Ne Bana Di Jodi", 2008, ["💍", "🥸", "🕺", "💡"], "A husband adopts a flashy disguise to become his wife’s dance partner."],
-["My Name Is Khan", 2010, ["🧳", "🇺🇸", "🗣️", "🏛️"], "Rizwan travels across America to deliver a personal message to the president."],
-["Dear Zindagi", 2016, ["🎥", "🛋️", "🧠", "🌊"], "A young cinematographer starts therapy and examines her relationships."],
-["Wake Up Sid", 2009, ["😴", "📸", "🏙️", "🌧️"], "A drifting college graduate finds direction through photography and a new friendship."],
-["Yeh Jawaani Hai Deewani", 2013, ["🏔️", "🎒", "💍", "🕺"], "A trek brings friends together, and a wedding reunites them years later."],
-["Bachna Ae Haseeno", 2008, ["💘", "👨‍💻", "🧳", "🙏"], "A man revisits old relationships to apologize after his own heart is broken."],
-["Band Baaja Baaraat", 2010, ["💍", "🥁", "💼", "💘"], "Two Delhi wedding planners struggle to keep business and romance separate."],
-["Ladies vs Ricky Bahl", 2011, ["👩‍👩‍👧‍👧", "🕴️", "💸", "🎭"], "Women team up to turn the tables on a charming con man."],
-["Dostana", 2008, ["🏖️", "🏠", "👬", "👩"], "Two men in Miami pretend to be a couple and fall for the same roommate."],
-["Love Aaj Kal", 2009, ["💑", "⌛", "🇬🇧", "☕"], "Two love stories in different eras explore how relationships change with time."],
-["Hum Tum", 2004, ["✏️", "👫", "✈️", "💘"], "A cartoonist and a woman he meets on a flight cross paths over several years."],
-["Salaam Namaste", 2005, ["🇦🇺", "👨‍🍳", "🎙️", "🤰"], "A chef and a radio host in Melbourne move in together and face an unexpected pregnancy."],
-["English Vinglish", 2012, ["🍬", "🗣️", "🏫", "🗽"], "A woman who makes laddoos secretly takes an English class in New York."],
-["Piku", 2015, ["🚗", "👴", "🚽", "🏙️"], "An architect takes a road trip to Kolkata with her father and his digestive complaints."],
-["Vicky Donor", 2012, ["🏏", "🧪", "👶", "🩺"], "A fertility doctor persuades a young man to become a donor."],
-["Badhaai Ho", 2018, ["🤰", "👵", "😳", "👪"], "A grown son struggles with the news that his middle-aged parents are expecting."],
-["Bala", 2019, ["👨‍🦲", "🪮", "🧴", "💍"], "A man tries to hide his premature hair loss and learns how little that solves."],
-["Dream Girl", 2019, ["☎️", "🎙️", "👩", "💘"], "A man charms callers by working under a woman’s name at a call center."],
-["Bareilly Ki Barfi", 2017, ["🍬", "📖", "✍️", "💌"], "A woman searches for the author of a novel that feels like it was written about her."],
-["Dum Laga Ke Haisha", 2015, ["📼", "💍", "🏃‍♂️", "🏆"], "An uneasy arranged marriage takes a turn at a wife-carrying competition."],
-["Stree", 2018, ["👻", "👩", "✍️", "🧵"], "A tailor and his friends face a spirit that abducts men during a festival."],
-["Bhool Bhulaiyaa", 2007, ["🏰", "🔑", "💃", "🥸"], "A psychiatrist investigates strange events tied to a dancer’s legend."],
-["Tumbbad", 2018, ["🌧️", "🪙", "👹", "🏚️"], "A man risks everything to steal gold from the lair of a forgotten deity."],
-["Bhediya", 2022, ["🐺", "🌕", "🌳", "🐾"], "A developer turns into a wolf after a bite in the forests of Arunachal Pradesh."],
-["Raazi", 2018, ["🕵️", "💍", "📻", "🇵🇰"], "An Indian spy marries into a Pakistani military family before the 1971 war."],
-["Uri: The Surgical Strike", 2019, ["🪖", "🛰️", "🌙", "🚁"], "A military team plans and carries out a cross-border operation."],
-["Border", 1997, ["🪖", "🏜️", "🛡️", "✈️"], "Indian soldiers hold a desert position at Longewala against an advancing force."],
-["Lakshya", 2004, ["🎯", "🪖", "🏔️", "🧗"], "An aimless young man becomes an army officer and fights to capture a mountain position."],
-["Rang De Basanti", 2006, ["🎬", "✊", "✈️", "📻"], "Friends cast in a film about revolutionaries confront a modern injustice."],
-["The Legend of Bhagat Singh", 2002, ["👳", "✊", "🇮🇳", "⛓️"], "Bhagat Singh becomes a revolutionary in the struggle against British rule."],
-["Bhaag Milkha Bhaag", 2013, ["🏃", "🥇", "⏱️", "🇮🇳"], "The Flying Sikh runs toward international glory while grappling with memories of Partition."],
-["Mary Kom", 2014, ["🥊", "👩", "🥇", "👶"], "A boxer fights her way back into competition after becoming a mother."],
-["83", 2021, ["🏏", "🏆", "🇮🇳", "🇬🇧"], "Kapil Dev’s team chases an unlikely cricket World Cup win in England."],
-["Sultan", 2016, ["🤼", "❤️", "🩸", "🏆"], "A wrestler attempts a comeback in mixed martial arts after a personal tragedy."],
-["Jodhaa Akbar", 2008, ["👑", "💍", "🕌", "⚔️"], "A political marriage between a Rajput princess and a Mughal emperor becomes a love story."],
-["Bajirao Mastani", 2015, ["⚔️", "🐎", "💃", "💔"], "A Maratha commander falls for a warrior princess, straining his existing marriage."],
-["Padmaavat", 2018, ["👑", "🏰", "⚔️", "🔥"], "A ruler besieges Chittor in a story inspired by the legend of Queen Padmavati."],
-["Gangubai Kathiawadi", 2022, ["🤍", "👩", "🏙️", "📢"], "A woman rises to power in Kamathipura and speaks up for her community."],
-["Gangs of Wasseypur", 2012, ["⛏️", "👨‍👦", "🔫", "🔥"], "A feud between families spans generations in a coal mining region."],
-["Special 26", 2013, ["🪪", "👮", "💎", "🎭"], "Con artists pose as investigators and raid wealthy targets."],
-["A Wednesday!", 2008, ["📞", "💣", "⏱️", "🏙️"], "An anonymous caller forces Mumbai police into a tense negotiation over bomb threats."],
-["Baby", 2015, ["🕵️", "🪖", "✈️", "🧳"], "A covert Indian counterterrorism team races to capture a fugitive abroad."],
-["Holiday: A Soldier Is Never Off Duty", 2014, ["🪖", "🏙️", "📱", "💣"], "An army officer on leave tracks a sleeper cell in Mumbai."],
-["Dil Se..", 1998, ["📻", "🚆", "💃", "💔"], "A radio journalist falls for a mysterious woman in a romance remembered for a dance on a train."],
-["Agneepath", 2012, ["🔥", "🏝️", "🔪", "💔"], "A son returns to confront the man who caused his father’s death in Mandwa."],
-["War", 2019, ["🕵️", "🏍️", "🎯", "👥"], "A soldier is assigned to track down his former mentor after he goes rogue."],
-["Pathaan", 2023, ["🕵️", "🧪", "🧊", "🚁"], "An agent races to stop a mercenary’s attack using a deadly virus."],
-["Jawan", 2023, ["👮", "🚇", "👩‍👩‍👧‍👧", "📺"], "A vigilante and a team of women stage public operations to expose corruption."],
-["Laapataa Ladies", 2023, ["👰", "👰", "🚆", "🧣"], "Two veiled brides are accidentally switched after getting off a train."],
-["12th Fail", 2023, ["📝", "📚", "🚔", "💪"], "A young man overcomes setbacks to pursue a career in the civil service."]
-]
-};
 const $=id=>document.getElementById(id);
 const names={hollywood:'Hollywood',kollywood:'Kollywood',bollywood:'Bollywood'};
 function shuffled(items){
@@ -682,115 +213,187 @@ function shuffled(items){
  if(result.length>1&&result.every((v,i)=>v===items[i])) result.push(result.shift());
  return result;
 }
-const ids=key=>movies[key].map((_,i)=>i);
-const makeGame=order=>({order,index:0,page:0,revealed:new Set(),results:{}});
-const editions=Object.fromEntries(Object.keys(movies).map(key=>[key,{full:makeGame(ids(key)),quick:null,isQuick:false}]));
-let mode='hollywood', lastClue='';
-const active=()=>editions[mode][editions[mode].isQuick?'quick':'full'];
+const filmId=movie=>movie[1]+':'+movie[0];
+const catalogue=new Map(Object.values(movies).flat().map(movie=>[filmId(movie),movie]));
+const ids=key=>movies[key].map(filmId);
+const makeDeck=order=>({order,movie:null,owner:0,revealed:false,quick:null});
+const scoreOf=score=>({
+ correct:Number.isSafeInteger(score?.correct)&&score.correct>=0?score.correct:0,
+ wrong:Number.isSafeInteger(score?.wrong)&&score.wrong>=0?score.wrong:0,
+});
+const saved=history.state?.reelRiddle;
+const durations=[1,2,5];
+const timer={
+ minutes:durations.includes(saved?.timer?.minutes)?saved.timer.minutes:1,
+ endsAt:Number.isFinite(saved?.timer?.endsAt)?saved.timer.endsAt:null,
+ dismissed:saved?.timer?.dismissed===true,
+};
+const scores=[scoreOf(saved?.scores?.[0]),scoreOf(saved?.scores?.[1])];
+
+function restoreLegacyDeck(key,previous){
+ const full=previous.full,quick=previous.quick,selected=previous.isQuick?quick:full;
+ const used=new Set();
+ const played=game=>{
+  const score=scoreOf(game);
+  return score.correct+score.wrong;
+ };
+ for(const game of [full,quick]){
+  if(!Array.isArray(game?.order))continue;
+  const count=played(game);
+  scores[0].correct+=scoreOf(game).correct;
+  scores[0].wrong+=scoreOf(game).wrong;
+  for(const id of game.order.slice(0,count))used.add(id);
+  if(game!==selected&&(game===quick||count||game.revealed))used.add(game.order[count]);
+ }
+ const available=id=>catalogue.has(id)&&!used.has(id);
+ const pending=selected?.order?.slice(played(selected))??[];
+ const remaining=pending.filter(available);
+ const pool=full?.order??shuffled(ids(key));
+ const deck=makeDeck([...new Set([...remaining,...pool.filter(available)])]);
+ if(previous.isQuick)deck.quick=remaining.length;
+ if(remaining[0]&&remaining[0]===pending[0]&&(key===saved.mode||previous.isQuick||played(selected)||selected?.revealed)){
+  deck.movie=deck.order.shift();
+  deck.revealed=selected?.revealed===true;
+  if(deck.quick!==null)deck.quick--;
+ }
+ return deck;
+}
+
+function restoreDeck(key){
+ const previous=saved?.editions?.[key];
+ if(!previous)return makeDeck(shuffled(ids(key)));
+ if(!Array.isArray(previous.order))return restoreLegacyDeck(key,previous);
+ const movie=catalogue.has(previous.movie)?previous.movie:null;
+ return {
+  order:[...new Set(previous.order.filter(id=>id!==movie&&catalogue.has(id)))],
+  movie,
+  owner:previous.owner===1?1:0,
+  revealed:movie!==null&&previous.revealed===true,
+  quick:Number.isInteger(previous.quick)&&previous.quick>=0&&previous.quick<=10?previous.quick:null,
+ };
+}
+const editions=Object.fromEntries(Object.keys(names).map(key=>[key,restoreDeck(key)]));
+let mode=Object.hasOwn(editions,saved?.mode)?saved.mode:'hollywood';
+let team=saved?.team===1?1:0,lastClue='';
+const active=()=>editions[mode];
 const edition=()=>names[mode];
-const current=s=>s.order[s.index];
-const pageSize=18;
-function focusGame(){
- const button=$('reveal');
- button.focus({preventScroll:true});
- const box=button.getBoundingClientRect();
- const view=window.visualViewport;
- const top=view?.offsetTop??0,bottom=top+(view?.height??window.innerHeight);
- if(box.top<top||box.bottom>bottom-8) button.scrollIntoView({block:'nearest'});
+const teamButtons=document.querySelectorAll('.team-card');
+
+function deal(game){
+ if(game.movie&&game.owner===team)return;
+ game.movie=game.quick===0?null:game.order.shift()??null;
+ game.owner=team;
+ game.revealed=false;
+ if(game.movie&&game.quick!==null)game.quick--;
+}
+
+function saveProgress(){
+ // The active history entry survives a refresh, including for the offline file.
+ try{history.replaceState({...history.state,reelRiddle:{mode,editions,scores,team,timer}},'');}catch{}
 }
 function render(){
- const state=editions[mode],s=active(),total=s.order.length,id=current(s),movie=movies[mode][id],shown=s.revealed.has(id);
- document.querySelectorAll('.mode').forEach(el=>el.setAttribute('aria-pressed',el.dataset.mode===mode));
- $('quick').textContent=state.isQuick?'Full game':'Quick 10';
- $('quick').setAttribute('aria-pressed',String(state.isQuick));
- $('industry').textContent=edition()+(state.isQuick?' · Quick 10':' edition');
- $('counter').textContent=String(s.index+1).padStart(2,'0')+' / '+total;
- const clueKey=mode+':'+id;
- if(clueKey!==lastClue){
-  lastClue=clueKey;
-  const tiles=$('clues').children;
+ const game=active();
+ deal(game);
+ const id=game.movie,movie=catalogue.get(id),isQuick=game.quick!==null;
+ const complete=!movie,shown=!complete&&game.revealed;
+ document.querySelectorAll('.mode').forEach(button=>button.setAttribute('aria-pressed',button.dataset.mode===mode));
+ $('quick').textContent=isQuick?'Full game':'Quick 10';
+ $('quick').setAttribute('aria-pressed',String(isQuick));
+ $('quick').disabled=!isQuick&&complete;
+ $('industry').textContent=edition()+(isQuick?' · Quick 10':' edition')+' · Team '+(team+1)+'’s turn';
+ teamButtons.forEach((button,index)=>{
+  button.setAttribute('aria-pressed',String(index===team));
+  button.querySelectorAll('[data-score]').forEach(value=>{
+   const next=String(scores[index][value.dataset.score]);
+   if(value.textContent!==next)value.textContent=next;
+  });
+ });
+ $('stage').hidden=complete;
+ $('round-actions').hidden=complete;
+ $('completion').hidden=!complete;
+ $('completion').textContent=game.quick===0?'Quick 10 complete':'No new movies in this edition';
+ const clueKey=complete?'':mode+':'+id;
+ if(movie&&clueKey!==lastClue){
   movie[2].forEach((emoji,i)=>{
    const glyph=document.createElement('span');
    glyph.className='clue-emoji';
    glyph.textContent=emoji;
-   tiles[i].replaceChildren(glyph);
+   $('clues').children[i].replaceChildren(glyph);
   });
  }
+ lastClue=clueKey;
  const reveal=$('reveal');
  reveal.textContent=shown?'Answer shown':'Reveal answer';
  reveal.setAttribute('aria-expanded',String(shown));
  reveal.setAttribute('aria-disabled',String(shown));
- reveal.parentElement.dataset.revealed=String(shown);
  $('answer').hidden=!shown;
  $('year').textContent=shown?edition()+' · '+movie[1]:'';
  $('title').textContent=shown?movie[0]:'';
  $('explanation').textContent=shown?movie[3]:'';
- document.querySelectorAll('.rate').forEach(el=>el.setAttribute('aria-pressed',s.results[id]===el.dataset.value));
- const scored=Object.keys(s.results).length,correct=Object.values(s.results).filter(x=>x==='correct').length;
- $('score').textContent=String(correct).padStart(2,'0');
- $('score-total').textContent='/ '+total+' movies';
- $('progress').style.transform='scaleX('+s.revealed.size/total+')';
- $('progress-copy').textContent=s.revealed.size+' of '+total+' answers revealed';
- const from=s.page*pageSize,to=Math.min(total,from+pageSize);
- $('range').textContent=(from+1)+'–'+to;
- $('rounds').replaceChildren(...s.order.slice(from,to).map((movieId,offset)=>{
-  const i=from+offset,button=document.createElement('button');
-  button.className='round'+(s.revealed.has(movieId)?' revealed':'')+(s.results[movieId]?' '+s.results[movieId]:'');
-  button.textContent=i+1;
-  if(i===s.index) button.setAttribute('aria-current','true');
-  button.setAttribute('aria-label','Movie '+(i+1)+(s.results[movieId]?', '+(s.results[movieId]==='correct'?'guessed correctly':'missed'):s.revealed.has(movieId)?', answer revealed':', unanswered'));
-  button.onclick=()=>{s.index=i;render();focusGame();};
-  return button;
- }));
- $('lineup-controls').hidden=total<=pageSize;
- $('page-back').disabled=s.page===0;$('page-next').disabled=to>=total;
- $('previous').disabled=s.index===0;$('next').disabled=s.index===total-1;
- $('shuffle').disabled=s.order.slice(s.index+1).filter(movieId=>!s.revealed.has(movieId)).length<2;
- $('completion').hidden=scored!==total;
- $('completion').textContent='Final score: '+correct+'/'+total+' correct. Restart for a fresh round.';
+ $('shuffle').disabled=complete||game.quick===0||game.order.length<2;
+ saveProgress();
 }
 function status(message=''){ $('status').textContent=message; }
-document.querySelectorAll('.mode').forEach(button=>button.onclick=()=>{mode=button.dataset.mode;status();render();});
-$('reveal').onclick=()=>{const s=active(),id=current(s);if(s.revealed.has(id))return;s.revealed.add(id);render();};
-document.querySelectorAll('.rate').forEach(button=>button.onclick=()=>{const s=active();s.results[current(s)]=button.dataset.value;render();});
-function move(by){const s=active();s.index=Math.max(0,Math.min(s.order.length-1,s.index+by));s.page=Math.floor(s.index/pageSize);status();render();}
-function useNav(button,by){move(by);if(button.disabled&&document.activeElement===button)$('reveal').focus({preventScroll:true});}
-$('previous').onclick=()=>useNav($('previous'),-1);$('next').onclick=()=>useNav($('next'),1);
-$('page-back').onclick=()=>{const s=active();s.page--;render();if($('page-back').disabled)$('page-next').focus();};
-$('page-next').onclick=()=>{const s=active();s.page++;render();if($('page-next').disabled)$('page-back').focus();};
+function switchTeam(next){
+ if(team===next)return;
+ team=next;
+ timer.endsAt=null;
+ status();render();renderTimer();
+}
+teamButtons.forEach((button,index)=>button.onclick=()=>switchTeam(index));
+document.querySelector('.skip-link').onclick=event=>{event.preventDefault();$('game').focus();};
+document.querySelectorAll('.mode').forEach(button=>{
+ button.onclick=()=>{mode=button.dataset.mode;status();render();};
+});
+$('reveal').onclick=()=>{
+ const game=active();
+ if(game.revealed||!game.movie)return;
+ game.revealed=true;
+ render();
+};
+document.querySelectorAll('.rate').forEach(button=>{
+ button.onclick=event=>{
+  const game=active();
+  if(!game.movie)return;
+  scores[team][button.dataset.result]++;
+  game.movie=null;
+  status();
+  render();
+  if(!game.movie)$('completion').focus();
+  else if(event.detail===0)$('reveal').focus({preventScroll:true});
+ };
+});
 $('shuffle').onclick=()=>{
- const s=active(),slots=s.order.flatMap((id,i)=>i>s.index&&!s.revealed.has(id)?[i]:[]);
- const order=shuffled(slots.map(i=>s.order[i]));
- slots.forEach((i,j)=>{s.order[i]=order[j];});
- render();status('Shuffled '+slots.length+' upcoming movies. Your score is intact.');
+ const game=active();
+ game.order=shuffled(game.order);
+ render();status('Upcoming movies shuffled.');
 };
 $('quick').onclick=()=>{
- const state=editions[mode];state.isQuick=!state.isQuick;
- if(state.isQuick&&!state.quick)state.quick=makeGame(shuffled(ids(mode)).slice(0,10));
- render();status(state.isQuick?'Quick 10: ten shuffled movies from '+edition()+'.':'Back to the full '+edition()+' game.');
+ const game=active();
+ game.quick=game.quick===null?9:null;
+ status();render();
 };
-$('restart').onclick=()=>{
- $('restart-copy').textContent='Reset the score and revealed answers for this '+(editions[mode].isQuick?'Quick 10':'edition')+' game and deal a fresh order.';
- $('restart-dialog').showModal();
-};
+$('restart').onclick=()=>$('restart-dialog').showModal();
 $('cancel').onclick=()=>$('restart-dialog').close();
 $('confirm').onclick=()=>{
- const state=editions[mode],old=active().order,fresh=shuffled(ids(mode));
- if(state.isQuick){
-  if(fresh.slice(0,10).every((id,i)=>id===old[i]))fresh.push(fresh.shift());
-  state.quick=makeGame(fresh.slice(0,10));
- }else{
-  if(fresh.every((id,i)=>id===old[i]))fresh.push(fresh.shift());
-  state.full=makeGame(fresh);
- }
- $('restart-dialog').close();render();status('A fresh round is ready.');
+ for(const key of Object.keys(editions))editions[key]=makeDeck(shuffled(ids(key)));
+ scores[0]=scoreOf();
+ scores[1]=scoreOf();
+ team=0;
+ lastClue='';
+ timer.endsAt=null;
+ $('restart-dialog').close();
+ status();render();renderTimer();
+ $('reveal').focus();
 };
 document.addEventListener('keydown',event=>{
- if($('restart-dialog').open||event.ctrlKey||event.altKey||event.metaKey||['INPUT','TEXTAREA','SELECT'].includes(event.target.tagName))return;
- if(event.key==='ArrowRight'){event.preventDefault();move(1);}
- else if(event.key==='ArrowLeft'){event.preventDefault();move(-1);}
- else if(event.code==='Space'&&!['BUTTON','SUMMARY','A'].includes(event.target.tagName)){event.preventDefault();if(!active().revealed.has(current(active())))$('reveal').click();}
+ if(event.code!=='Space'||event.ctrlKey||event.altKey||event.metaKey)return;
+ if(event.target!==document.body&&event.target!==$('game'))return;
+ if(document.querySelector('dialog[open]')||$('round-actions').hidden)return;
+ event.preventDefault();
+ $('reveal').click();
 });
+const offlinePage=document.documentElement.cloneNode(true);
 const shareGame=$('share-game');
 const onlineGame=/^https?:$/.test(location.protocol);
 shareGame.hidden=!onlineGame;
@@ -813,18 +416,70 @@ $('copy-link').onclick=async()=>{
  catch{field.focus();field.select();$('share-status').textContent='Link selected. Copy it to share.';}
 };
 $('download').onclick=()=>{
- const copy=document.documentElement.cloneNode(true);
- // Clear any visible answer and round state from the exported markup.
- for(const id of ['title','explanation','year','rounds','completion','status'])copy.querySelector('#'+id).textContent='';
- copy.querySelectorAll('#clues .clue').forEach(tile=>tile.replaceChildren());
- copy.querySelector('#answer').hidden=true;copy.querySelector('#lineup').open=false;
- copy.querySelector('#share-dialog').open=false;copy.querySelector('#share-link').removeAttribute('value');copy.querySelector('#share-status').textContent='';
- const revealCopy=copy.querySelector('#reveal');
- revealCopy.textContent='Reveal answer';revealCopy.setAttribute('aria-expanded','false');revealCopy.setAttribute('aria-disabled','false');revealCopy.parentElement.dataset.revealed='false';
- const blob=new Blob(['<!DOCTYPE html>\n'+copy.outerHTML],{type:'text/html;charset=utf-8'});
+ const script=offlinePage.querySelector('#movie-catalogue');
+ script.removeAttribute('src');
+ // Escape '<' so film text cannot close the inline script in the downloaded HTML.
+ script.textContent='const movies = '+JSON.stringify(movies).replaceAll('<','\\u003c')+';';
+ const blob=new Blob(['<!DOCTYPE html>\n'+offlinePage.outerHTML],{type:'text/html;charset=utf-8'});
  const url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='reel-riddle.html';link.click();
  setTimeout(()=>URL.revokeObjectURL(url),1000);status('HTML download ready. Open the file in a browser to play offline.');
 };
+const timerBar=$('timer-bar');
+const timerDuration=$('timer-duration');
+const timerToggle=$('timer-toggle');
+const timerDialog=$('timer-dialog');
+let timerTick;
+
+function renderTimer(){
+ clearTimeout(timerTick);
+ const started=timer.endsAt!==null;
+ const milliseconds=started?Math.max(0,timer.endsAt-Date.now()):timer.minutes*60000;
+ const seconds=Math.ceil(milliseconds/1000);
+ const running=started&&seconds>0;
+ $('timer-time').textContent=Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+ if(timerBar.dataset.running!==String(running)){
+  timerBar.dataset.running=String(running);
+  timerDuration.disabled=running;
+  timerToggle.textContent=running?'Reset':'Start';
+  timerToggle.setAttribute('aria-label',running?'Reset timer':'Start timer');
+ }
+ if(running)timerTick=setTimeout(renderTimer,milliseconds%1000||1000);
+ if(started&&!seconds&&!timer.dismissed&&!document.querySelector('dialog[open]')){
+  $('timer-score-label').textContent='Team '+(team+1)+'’s score';
+  $('timer-correct').textContent=scores[team].correct;
+  $('timer-wrong').textContent=scores[team].wrong;
+  $('timer-pass').textContent='Pass to Team '+(2-team);
+  timerDialog.showModal();
+ }
+}
+timerDuration.value=String(timer.minutes);
+timerDuration.onchange=()=>{
+ const minutes=Number(timerDuration.value);
+ if(!durations.includes(minutes))return;
+ timer.minutes=minutes;
+ timer.endsAt=null;
+ saveProgress();renderTimer();
+};
+timerToggle.onclick=()=>{
+ timer.endsAt=timerBar.dataset.running==='true'?null:Date.now()+timer.minutes*60000;
+ timer.dismissed=false;
+ saveProgress();renderTimer();
+};
+function dismissTimer(){
+ timer.dismissed=true;
+ saveProgress();
+ timerDialog.close();
+}
+$('timer-continue').onclick=dismissTimer;
+$('timer-pass').onclick=()=>{
+ timerDialog.close();
+ switchTeam(1-team);
+ $(active().movie?'reveal':'completion').focus();
+};
+timerDialog.addEventListener('cancel',event=>{event.preventDefault();dismissTimer();});
+document.querySelectorAll('dialog:not(#timer-dialog)').forEach(dialog=>dialog.addEventListener('close',renderTimer));
+document.addEventListener('visibilitychange',renderTimer);
+
 const motionKey='reel-riddle-animate-clues';
 const motionToggle=$('animate-clues');
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -841,8 +496,8 @@ motionToggle.addEventListener('change',()=>{
  try{localStorage.setItem(motionKey,savedMotion);}catch{}
 });
 reducedMotion.addEventListener('change',()=>{if(savedMotion===null)setClueMotion(!reducedMotion.matches);});
-$('lineup').open=matchMedia('(min-width:720px)').matches;
 render();
+renderTimer();
 
 </script>
 </body>
